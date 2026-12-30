@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Restaurant | Weekly Menu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#welcome" data-page="welcome">Family Restaurant</a>
+    <p>Good food, made fresh.</p>
+    <nav aria-label="Main navigation">
+      <a href="#welcome" data-page="welcome">Welcome</a>
+      <a href="#menu-one" data-page="menu-one">Menu</a>
+      <a href="#reservation" data-page="reservation">Make reservation</a>
+      <a href="#contact" data-page="contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="welcome" class="page welcome-page" aria-labelledby="welcome-title">
+      <div class="welcome-content"><p class="eyebrow">Fresh flavours, every day</p><h1 id="welcome-title">Welcome to<br><span>Family Restaurant</span></h1><p class="welcome-copy">Enjoy comforting favourites and delicious homemade meals, prepared with care for the whole family.</p><button class="button" type="button" data-go="menu-one">View this week's menu <span aria-hidden="true">→</span></button></div>
+      <div class="welcome-badge" aria-hidden="true"><span>Made</span><strong>Fresh</strong><span>with love</span></div>
+    </section>
+    <section id="menu-one" class="page menu-page" aria-labelledby="menu-one-title" hidden>
+      <div class="page-heading"><p class="eyebrow">Full menu · page one</p><h2 id="menu-one-title">Our weekly menu</h2><p>YORUBA SPECIAL</p></div>
+      <div class="menu-grid">
+        <article class="day-card"><span class="day-number">01</span><h3>Monday</h3><p><strong>Breakfast:</strong> Bread, fried egg and tea/coffee</p><p><strong>Lunch:</strong> Jollof rice with grilled chicken and Chapman</p><p><strong>Dinner:</strong> Amala with gbegiri and ewedu soup</p></article>
+        <article class="day-card"><span class="day-number">02</span><h3>Tuesday</h3><p><strong>Breakfast:</strong> Akara with pap or custard</p><p><strong>Lunch:</strong> Spaghetti bolognese with turkey</p><p><strong>Dinner:</strong> Boiled yam with sardine stew</p></article>
+        <article class="day-card"><span class="day-number">03</span><h3>Wednesday</h3><p><strong>Breakfast:</strong> Fried plantain with egg</p><p><strong>Lunch:</strong> White rice with beef stew</p><p><strong>Dinner:</strong> Yam porridge (asaro)</p></article>
+        <article class="day-card"><span class="day-number">04</span><h3>Thursday</h3><p><strong>Breakfast:</strong> Indomie noodles with chicken</p><p><strong>Lunch:</strong> Pounded yam, egusi soup and fish</p><p><strong>Dinner:</strong> Grilled chicken with fries and ketchup</p></article>
+        <article class="day-card"><span class="day-number">05</span><h3>Friday</h3><p><strong>Breakfast:</strong> Moi moi with custard or pap</p><p><strong>Lunch:</strong> Coconut rice with baked fish and plantain</p><p><strong>Dinner:</strong> Goat meat pepper soup</p></article>
+        <article class="day-card"><span class="day-number">06</span><h3>Saturday</h3><p><strong>Breakfast:</strong> Pancakes or waffles with juice or tea</p><p><strong>Lunch:</strong> Jollof pasta with turkey</p><p><strong>Dinner:</strong> Peppered suya</p></article>
+        <article class="day-card"><span class="day-number">07</span><h3>Sunday</h3><p><strong>Breakfast:</strong> Toasted bread with tea</p><p><strong>Lunch:</strong> Ofada rice with goat stew</p><p><strong>Dinner:</strong> Catfish pepper soup</p></article>
+      </div>
+      <div class="page-actions"><span></span><button class="button" type="button" data-go="menu-two">Next menu page <span aria-hidden="true">→</span></button></div>
+    </section>
+    <section id="menu-two" class="page menu-page" aria-labelledby="menu-two-title" hidden>
+      <div class="page-heading"><p class="eyebrow">Full menu · page two</p><h2 id="menu-two-title">Our weekly menu</h2><p>IGBO SPECIAL</p></div>
+      <div class="menu-grid">
+        <article class="day-card"><span class="day-number">01</span><h3>Monday</h3><p><strong>Breakfast:</strong> Agidi and beans</p><p><strong>Lunch:</strong> Ofe Oha with fufu </p><p><strong>Dinner:</strong> Yam with goat meat pepper soup</p></article>
+        <article class="day-card"><span class="day-number">02</span><h3>Tuesday</h3><p><strong>Breakfast:</strong> Okpa </p><p><strong>Lunch:</strong> Ofe Onugbu (bitter leaf soup) with fufu</p><p><strong>Dinner:</strong> Ukwa (breadfruit porridge)</p></article>
+        <article class="day-card"><span class="day-number">03</span><h3>Wednesday</h3><p><strong>Breakfast:</strong> Moi moi</p><p><strong>Lunch:</strong> Okro soup with pounded yam</p><p><strong>Dinner:</strong> Abacha (African salad) </p></article>
+        <article class="day-card"><span class="day-number">04</span><h3>Thursday</h3><p><strong>Breakfast:</strong> Akara and pap </p><p><strong>Lunch:</strong> Ofe Nsala (white soup) with utara ji </p><p><strong>Dinner:</strong> Yam porridge (Ji mmiri oku)</p></article>
+        <article class="day-card"><span class="day-number">05</span><h3>Friday</h3><p><strong>Breakfast:</strong>  Boiled yam with palm oil sauce (Ji na mmanụ)</p><p><strong>Lunch:</strong> Ogbono soup with Garri(Cassava Flakes) </p><p><strong>Dinner:</strong> Nkwobi(spice cow foot)</p></article>
+        <article class="day-card"><span class="day-number">06</span><h3>Saturday</h3><p><strong>Breakfast:</strong> Plantain porridge (Osukwu)</p><p><strong>Lunch:</strong> Ofe Akwu (palm nut stew) with rice or utara</p><p><strong>Dinner:</strong> Pepper soup (Ukodo)</p></article>
+        <article class="day-card"><span class="day-number">07</span><h3>Sunday</h3><p><strong>Breakfast:</strong> Native rice (Igbo style)</p><p><strong>Lunch:</strong> Ofe Egwusi (melon seed soup) with pounded yam </p><p><strong>Dinner:</strong> Isi ewu(Spicey goat head dish)</p></article>
+      </div>
+      <div class="page-actions"><button class="button button-secondary" type="button" data-go="menu-one"><span aria-hidden="true">←</span> Previous page</button><button class="button" type="button" data-go="menu-three">Next menu page <span aria-hidden="true">→</span></button></div>
+    </section>
+    <section id="menu-three" class="page menu-page" aria-labelledby="menu-three-title" hidden>
+      <div class="page-heading"><p class="eyebrow">Full menu · page three</p><h2 id="menu-three-title">Our weekly menu</h2><p>HAUSA SPECIAL</p></div>
+      <div class="menu-grid">
+        <article class="day-card"><span class="day-number">01</span><h3>Monday</h3><p><strong>Breakfast:</strong> Koko & Kosai</p><p><strong>Lunch:</strong> Tuwo Shinkafa with Miyan Taushe</p><p><strong>Dinner:</strong> Dan Wake </p></article>
+        <article class="day-card"><span class="day-number">02</span><h3>Tuesday</h3><p><strong>Breakfast:</strong> Masa (Waina)</p><p><strong>Lunch:</strong> Miyan Kuka with Tuwo Masara</p><p><strong>Dinner:</strong>  Suya & Kunun Gyada </p></article>
+        <article class="day-card"><span class="day-number">03</span><h3>Wednesday</h3><p><strong>Breakfast:</strong> Kosai (Hausa Akara) with Kunu</p><p><strong>Lunch:</strong> Dambun Shinkafa</p><p><strong>Dinner:</strong> Taliya (Hausa pasta) with tomato/meat sauce</p></article>
+        <article class="day-card"><span class="day-number">04</span><h3>Thursday</h3><p><strong>Breakfast:</strong> Bread & Tea (Hausa-style)</p><p><strong>Lunch:</strong> Miyan Geda with Tuwo</p><p><strong>Dinner:</strong> Kilishi & Zobo</p></article>
+        <article class="day-card"><span class="day-number">05</span><h3>Friday</h3><p><strong>Breakfast:</strong> Fura da Nono</p><p><strong>Lunch:</strong> Olele / Dan Wake</p><p><strong>Dinner:</strong> Miyan Taushe with Tuwo Masara </p></article>
+        <article class="day-card"><span class="day-number">06</span><h3>Saturday</h3><p><strong>Breakfast:</strong> Hausa Koko & Koose</p><p><strong>Lunch:</strong>  Tuwo Shinkafa with Miyan Kuka </p><p><strong>Dinner:</strong> Funkaso </p></article>
+        <article class="day-card"><span class="day-number">07</span><h3>Sunday</h3><p><strong>Breakfast:</strong> Masa with Honey or Yaji </p><p><strong>Lunch:</strong> Tuwo Shinkafa with Miyan Taushe</p><p><strong>Dinner:</strong>  Pepper Soup</p></article>
+      </div>
+      <div class="page-actions"><button class="button button-secondary" type="button" data-go="menu-two">←<span> Previous page</button><a class="button" href="mailto:akintolakehinde679@gmail.com">Contact us <span aria-hidden="true">→</span></a></div>
+    </section>
+    <section id="reservation" class="page reservation-page" aria-labelledby="reservation-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">Book your table</p>
+        <h2 id="reservation-title">Make a reservation</h2>
+      </div>
+
+      <form id="reservation-form">
+        <label for="guest-name">Name</label>
+        <input type="text" id="guest-name" required>
+
+        <label for="guest-email">Email</label>
+        <input type="email" id="guest-email" required>
+
+        <label for="reservation-date">Date</label>
+        <input type="date" id="reservation-date" required>
+
+        <label for="reservation-time">Time</label>
+        <input type="time" id="reservation-time" required>
+
+        <label for="guest-count">Number of guests</label>
+        <input type="number" id="guest-count" min="1" max="20" required>
+
+        <button class="button" type="submit">Submit reservation</button>
+      </form>
+
+      <p id="reservation-message" hidden>
+        Thank you! Your reservation request has been received.
+      </p>
+    </section>
+    <section id="contact" class="page contact-page" aria-labelledby="contact-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">Get in touch</p>
+        <h2 id="contact-title">Contact us</h2>
+      </div>
+
+      <p>We would love to hear from you.</p>
+
+      <p>
+        Email:
+        <a href="mailto:akintolakehinde679@gmail.com">
+          akintolakehinde679@gmail.com
+        </a>
+      </p>
+
+      <p>WhatsApp Number: +234 8034760149</p>
+
+      <p>Address: Yet to be disclosed</p>
+    </section>
+  </main>
+  <footer class="site-footer"><p>Family Restaurant · Good food, made fresh.</p></footer>
+  <script>
+    const pages = document.querySelectorAll('.page');
+    const showPage = (pageId, updateUrl = true) => {
+      const page = document.getElementById(pageId) || document.getElementById('welcome');
+      pages.forEach((item) => { item.hidden = item !== page; });
+      document.querySelectorAll('[data-page]').forEach((link) => link.classList.toggle('active', link.dataset.page === page.id));
+      if (updateUrl) history.replaceState(null, '', '#' + page.id);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    document.querySelectorAll('[data-go], [data-page]').forEach((control) => control.addEventListener('click', (event) => {
+      event.preventDefault();
+      showPage(control.dataset.go || control.dataset.page);
+    }));
+    showPage(location.hash.slice(1) || 'welcome', false);
+
+    document.querySelector('#reservation-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+
+      document.querySelector('#reservation-form').hidden = true;
+      document.querySelector('#reservation-message').hidden = false;
+    });
+  </script>
+</body>
+</html>
